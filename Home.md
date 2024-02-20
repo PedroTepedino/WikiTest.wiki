@@ -1,2 +1,2 @@
-Welcome to the WikiTest wiki!
+Esse é um teste da wiki
 
